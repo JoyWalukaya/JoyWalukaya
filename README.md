@@ -65,6 +65,7 @@
 <br />
 
 <p align="left"><b>🤖 &nbsp; Machine Learning & AI</b></p>
+
 - [Nairobi Matatu Fare Prediction](https://github.com/JoyWalukaya/Nairobi-matatu-fare-prediction): predicts Nairobi matatu fares from route, time of day and traffic, using a regression model trained on a dataset I designed and calibrated to real fares
 
 - [Olympic Medal Prediction](https://github.com/JoyWalukaya/MLCountryMedalWinPrediction): a model that predicts how many medals a country will win at the Olympics from past results
