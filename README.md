@@ -62,6 +62,12 @@
 
 <br />
 
+<p align="left"><b>✍️ &nbsp; Technical Writing</b></p>
+
+- [Technical Writing Portfolio](https://github.com/JoyWalukaya/TechnicalWritingPortfolio): guides, tutorials and API documentation
+
+<br />
+
 <p align="left"><b>💻 &nbsp; Software Development</b></p>
 
 - [Achie Sells Cars](https://github.com/JoyWalukaya/achie-sells-cars): a web app for listing cars for sell
@@ -74,11 +80,6 @@
 <br />
 
 
-<p align="left"><b>✍️ &nbsp; Technical Writing</b></p>
-
-- [Technical Writing Portfolio](https://github.com/JoyWalukaya/TechnicalWritingPortfolio): guides, tutorials and API documentation
-
-<br />
 <hr />
 <br />
 
