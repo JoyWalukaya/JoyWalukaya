@@ -7,7 +7,11 @@
 
 <br />
 
-<img align="right" height="210" src="https://i.imgflip.com/65efzo.gif" alt="coding gif" />
+<p align="center">
+  <img height="210" src="https://i.imgflip.com/65efzo.gif" alt="coding gif" />
+</p>
+
+<br />
 
 <p align="center"><b>🛠️ &nbsp; Tech Stack</b></p>
 
@@ -43,7 +47,7 @@
   </a>
 </div>
 
-<br clear="both" />
+<br />
 <hr />
 <br />
 
