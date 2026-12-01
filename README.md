@@ -7,15 +7,13 @@
 
 <br />
 
-<p align="center">
-  <img height="210" src="https://i.imgflip.com/65efzo.gif" alt="coding gif" />
-</p>
-
-<br />
+<table align="center">
+  <tr>
+    <td width="520" align="center" valign="middle">
 
 <p align="center"><b>🛠️ &nbsp; Tech Stack</b></p>
 
-<div align="center">
+<p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
@@ -31,13 +29,13 @@
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</div>
+</p>
 
 <br />
 
 <p align="center"><b>📫 &nbsp; Connect With Me</b></p>
 
-<div align="center">
+<p align="center">
   <a href="mailto:walukayajoy@gmail.com">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
   </a>
@@ -45,9 +43,15 @@
   <a href="https://www.linkedin.com/in/joywalukaya">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
   </a>
-</div>
+</p>
 
-<br />
+   </td>
+    <td align="center" valign="middle">
+      <img height="240" src="https://i.imgflip.com/65efzo.gif" alt="coding gif" />
+    </td>
+  </tr>
+</table>
+
 <hr />
 <br />
 
