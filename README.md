@@ -53,6 +53,15 @@
 
 <br />
 
+<p align="left"><b>🤖 &nbsp; Machine Learning & AI</b></p>
+
+- [Nairobi Matatu Fare Prediction](https://github.com/JoyWalukaya/Nairobi-matatu-fare-prediction): predicts Nairobi matatu fares from route, time of day and traffic, using a regression model trained on a dataset I designed and calibrated to real fares
+
+- [Olympic Medal Prediction](https://github.com/JoyWalukaya/MLCountryMedalWinPrediction): a model that predicts how many medals a country will win at the Olympics from past results
+- [Molecule Solubility Prediction](https://github.com/JoyWalukaya/ML-molecule_solubility_prediction): a model that predicts how well a molecule dissolves, useful for assessing potential drug candidates
+
+<br />
+
 <p align="left"><b>💻 &nbsp; Software Development</b></p>
 
 - [Achie Sells Cars](https://github.com/JoyWalukaya/achie-sells-cars): a web app for listing cars for sell
@@ -64,14 +73,6 @@
 
 <br />
 
-<p align="left"><b>🤖 &nbsp; Machine Learning & AI</b></p>
-
-- [Nairobi Matatu Fare Prediction](https://github.com/JoyWalukaya/Nairobi-matatu-fare-prediction): predicts Nairobi matatu fares from route, time of day and traffic, using a regression model trained on a dataset I designed and calibrated to real fares
-
-- [Olympic Medal Prediction](https://github.com/JoyWalukaya/MLCountryMedalWinPrediction): a model that predicts how many medals a country will win at the Olympics from past results
-- [Molecule Solubility Prediction](https://github.com/JoyWalukaya/ML-molecule_solubility_prediction): a model that predicts how well a molecule dissolves, useful for assessing potential drug candidates
-
-<br />
 
 <p align="left"><b>✍️ &nbsp; Technical Writing</b></p>
 
