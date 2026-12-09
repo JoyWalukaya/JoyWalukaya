@@ -1,4 +1,4 @@
-<p align="center"><b>Hi 👋! I'm Joy Walukaya, a Software Developer, Machine Learning & AI Practitioner and Technical Writer</b></p>
+<p align="center"><b>Hi 👋! I'm Joy Walukaya, a Software Developer, Machine Learning & AI Enthusiast and Technical Writer</b></p>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=JoyWalukaya&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph" />
@@ -63,11 +63,13 @@
 
 <p align="left"><b>🤖 &nbsp; Machine Learning & AI</b></p>
 
-- [Nairobi Matatu Fare Prediction](https://github.com/JoyWalukaya/Nairobi-matatu-fare-prediction): predicts Nairobi matatu fares from route, time of day and traffic, using a regression model trained on a dataset I designed and calibrated to real fares
+- [Nairobi Matatu Fare Prediction](https://github.com/JoyWalukaya/Nairobi-matatu-fare-prediction): predicts matatu fares in Nairobi from route, time and traffic. Supervised regression with scikit-learn (linear regression and random forest), deployed as a live FastAPI web app.
 
-- [Olympic Medal Prediction](https://github.com/JoyWalukaya/MLCountryMedalWinPrediction): a model that predicts how many medals a country will win at the Olympics from past results
-- [Molecule Solubility Prediction](https://github.com/JoyWalukaya/ML-molecule_solubility_prediction): a model that predicts how well a molecule dissolves, useful for assessing potential drug candidates
+- [Olympic Medal Prediction](https://github.com/JoyWalukaya/MLCountryMedalWinPrediction): predicts how many medals a country will win at the Olympics from past results. A supervised regression model.
 
+- [Molecule Solubility Prediction](https://github.com/JoyWalukaya/ML-molecule_solubility_prediction): predicts how well a molecule dissolves to help assess drug candidates. Supervised regression applied to chemistry data.
+
+- [Crop Disease Detection](https://github.com/JoyWalukaya/crop-disease-detection): detects maize leaf disease from a photo. Deep learning for computer vision, using a convolutional neural network (CNN) for image classification.
 <br />
 
 <p align="left"><b>✍️ &nbsp; Technical Writing</b></p>
