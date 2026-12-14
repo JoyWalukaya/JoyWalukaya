@@ -1,4 +1,4 @@
-<p align="center"><b>Hi 👋! I'm Joy Walukaya, a Software Developer, Machine Learning & AI Enthusiast and Technical Writer</b></p>
+<p align="center"><b>Hi 👋! I'm Joy Walukaya, a software developer, machine learning & AI enthusiast and technical writer</b></p>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=JoyWalukaya&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph" />
