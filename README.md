@@ -69,7 +69,7 @@
 
 - [Molecule Solubility Prediction](https://github.com/JoyWalukaya/ML-molecule_solubility_prediction): predicts how well a molecule dissolves to help assess drug candidates. Supervised regression applied to chemistry data.
 
-- [Crop Disease Detection](https://github.com/JoyWalukaya/crop-disease-detection): detects maize leaf disease from a photo. Deep learning for computer vision, using a convolutional neural network (CNN) for image classification.
+- [Crop Disease Detection](https://github.com/JoyWalukaya/crop-disease-detection): detects maize leaf disease from a photo, using deep learning and a convolutional neural network (CNN) with transfer learning. [Live app](https://crop-disease-detection-gwtyaksaojbgp8nadebjyk.streamlit.app/)
 <br />
 
 <p align="left"><b>✍️ &nbsp; Technical Writing</b></p>
